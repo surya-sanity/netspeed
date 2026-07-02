@@ -8,6 +8,15 @@ A minimal macOS menu bar app that displays live upload and download network spee
 ↓1.2M/s ↑240K/s
 ```
 
+## Download
+
+**[NetSpeed.zip — v1.0.0](https://github.com/surya-sanity/netspeed/releases/latest/download/NetSpeed.zip)**
+
+1. Unzip and move `NetSpeed.app` to `/Applications`
+2. Double-click to launch — speeds appear in the menu bar immediately
+
+> First launch: if macOS blocks it, right-click → Open → Open
+
 ## Requirements
 
 - macOS 13+
